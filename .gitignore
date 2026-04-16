@@ -1,0 +1,9 @@
+.idea
+/logs
+log.path_*
+*.log
+build/
+*.jar
+*.class
+*.iml
+/target
